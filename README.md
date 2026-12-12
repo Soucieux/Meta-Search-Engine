@@ -174,8 +174,9 @@ For source changes, follow the [Meta Search Engine contribution guide](CONTRIBUT
 **Change-history numbering:** This project uses dated history and does not assign project-level
 version or build numbers. Follow the [version and build policy](CONTRIBUTING.md#version-and-build-policy).
 
-The 2021 commits carry the project's own development labels, from V 0.2.1 to Version 3.31. The
-records below keep them as history; they are not project versions.
+The 2021 commits were first named by the project's own development labels, from V 0.2.1 to
+Version 3.31; each commit's subject now says what it does. The records below keep the labels as
+history; they are not project versions.
 
 One record per change; complete details and evidence are in [CHANGELOG.md](CHANGELOG.md). Older work dates and Git checkpoints remain labelled when they differ.
 

@@ -616,7 +616,7 @@ Every change to Meta Search Engine, newest first, in one shape: the summary from
 ### Delivered
 
 - **Status:** delivered uncommitted on 2026-10-01, then committed the same day as `ac6de06` (the
-  import with its history), `b4916ac` and `a6fb26c`.
+  import with its history), `69c3fe7` and `9f739d2`.
 
 <a id="semver-update"></a>
 
