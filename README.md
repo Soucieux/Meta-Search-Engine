@@ -36,7 +36,9 @@ The feature list as the project recorded it at Version 3.31 in April 2021, by wh
 #### Search
 
 - **Completed in 2021:** Search bar; Search results; Search engine filter (Google).
-- **Search:** every query asks Tavily for 10 live results through the development server and lists them in Tavily's order. Without a Tavily key, or once the month's free searches are used up, the results page says why. Google and Bing are unavailable.
+- **Search:** every query asks Tavily for 10 live results through the development server and lists them in Tavily's order.
+  - Without a Tavily key, or once the month's free searches are used up, the results page says why.
+  - Google and Bing are unavailable.
 - **Build:** Vite serves the app with `npm start` and builds it with `npm run build`.
 
 #### Filters
@@ -67,8 +69,9 @@ npm start
 ```
 
 1. First create `.env.local` in this folder with the line `TAVILY_API_KEY=` followed by your Tavily
-   key. Only the development server reads it, and the page never receives it; the server restarts
-   by itself when `.env.local` changes.
+   key.
+   - Only the development server reads it, and the page never receives it; the server restarts by
+     itself when `.env.local` changes.
 2. `npm start` serves the app at http://localhost:3000; add `-- --port <number>` to use another port.
 
 Each search uses one of Tavily's free monthly searches, 1,000 on the free plan in October 2026.
@@ -108,9 +111,10 @@ Open a saved page, remove it, or go back to the results
 ## Architecture
 
 The app runs in the browser. `src/index.jsx` mounts the router, class components draw the three
-pages, and every piece of state lives in the browser's local storage. `src/webSearch.js` asks the
-development server's `/live/search` address for live results, which `scripts/liveSearch.js` fetches
-from Tavily with the key in `.env.local`.
+pages, and every piece of state lives in the browser's local storage.
+
+`src/webSearch.js` asks the development server's `/live/search` address for live results, which
+`scripts/liveSearch.js` fetches from Tavily with the key in `.env.local`.
 
 ### Frontend & Presentation
 
