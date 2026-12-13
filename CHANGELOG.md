@@ -133,8 +133,10 @@ Every change to Meta Search Engine, newest first, in one shape: the summary from
 ### Changed
 
 - **Why:** the README carried every record's details in one collapsed block, so a reader opened the table and then searched the block, and the details had no fixed shape.
-- **Changelog:** `CHANGELOG.md` holds every record this project ever kept, newest first. An entry is its anchor, a dated heading, its summary bullets, then only the subsections it needs: Added, Changed, Fixed, Removed, Checked, Delivered.
-- **Migration:** each earlier record's labelled bullets sit under Changed, its evidence under Checked and its status under Delivered; a record over the block limit became a lead with sub-points. Every statement was carried over; none was shortened.
+- **Changelog:** `CHANGELOG.md` holds every record this project ever kept, newest first.
+  - An entry is its anchor, a dated heading, its summary bullets, then only the subsections it needs: Added, Changed, Fixed, Removed, Checked, Delivered.
+- **Migration:** each earlier record's labelled bullets sit under Changed, its evidence under Checked and its status under Delivered; a record over the block limit became a lead with sub-points.
+  - Every statement was carried over; none was shortened.
 - **README:** the Change history table keeps the newest ten rows, each Details cell opening its entry; the details block and the earlier-history list are gone, and every link into a record now reaches the changelog.
 - **Scope:** Documentation only.
 
@@ -187,8 +189,8 @@ Every change to Meta Search Engine, newest first, in one shape: the summary from
 ### Checked
 
 - **Evidence:** compared with the previous version, no word is removed, and the headings, anchors,
-  links, code spans, numbers and fenced samples are identical. The README layout, link and history
-  checks pass.
+  links, code spans, numbers and fenced samples are identical.
+  - The README layout, link and history checks pass.
 
 <a id="source-simplification"></a>
 
@@ -215,9 +217,9 @@ Every change to Meta Search Engine, newest first, in one shape: the summary from
 - **Search words:** the bold search words in a snippet now include words that start with an
   accented or non-Latin letter, such as *école* or *北京*; the old word boundary only recognised
   ASCII letters.
-- **Search box:** the clear button appears whenever the box has text, on the results page too,
-  and the box is a controlled input instead of being read and cleared through the document.
-  Search runs when the form is submitted, so Enter and the Search button share one handler.
+- **Search box:** the clear button appears whenever the box has text, on the results page too, and
+  the box is a controlled input instead of being read and cleared through the document.
+  - Search runs when the form is submitted, so Enter and the Search button share one handler.
 - **Filters:**
   - ticking a website or switching the Web source redraws the page without navigating, so the Back
     button no longer has to step through every click.
@@ -366,9 +368,9 @@ Every change to Meta Search Engine, newest first, in one shape: the summary from
   - A status line counts the results shown and the sites hidden, results are numbered in one panel,
     and each result's Favourite or Remove button sits in its own column.
   - A saved result also carries a Saved tag.
-- **States:** Bing reads unavailable instead of looking like a working button. Hiding every site,
-  turning Google off and an empty My Pages each have their own message, and every control shows a
-  blue ring when reached with the keyboard.
+- **States:** Bing reads unavailable instead of looking like a working button.
+  - Hiding every site, turning Google off and an empty My Pages each have their own message, and
+    every control shows a blue ring when reached with the keyboard.
 - **My Pages:** cards show each page's address, title and snippet, and Remove takes a page off the
   list; until now pages could be removed only from the results page.
 - **Google button:**
@@ -379,15 +381,16 @@ Every change to Meta Search Engine, newest first, in one shape: the summary from
     search had shown them anyway.
 - **Kept:** the clear button in the search box, which empties the box and the saved query.
 - **Code:** the icons are Bootstrap Icons 1.13.1 glyphs, inlined in `src/icons.jsx`;
-  `src/address.jsx` sets each address's site in bold. The Google and Bing image icons left `html/`,
-  and Bootstrap now loads before the project's stylesheets.
+  `src/address.jsx` sets each address's site in bold.
+  - The Google and Bing image icons left `html/`, and Bootstrap now loads before the project's
+    stylesheets.
 
 ### Checked
 
-- **Checks:** 20 tests pass, and `npm run build` builds 104 modules. In headless Chromium at 1,280,
-  1,440 and 1,920 pixels wide, every page and state matched the design's mockups, the search box
-  lined up with the results, nothing scrolled sideways, and there were no console errors or
-  warnings.
+- **Checks:** 20 tests pass, and `npm run build` builds 104 modules.
+  - In headless Chromium at 1,280, 1,440 and 1,920 pixels wide, every page and state matched the
+    design's mockups, the search box lined up with the results, nothing scrolled sideways, and there
+    were no console errors or warnings.
 
 <a id="framework-upgrade"></a>
 
@@ -401,10 +404,11 @@ Every change to Meta Search Engine, newest first, in one shape: the summary from
 
 - **Frameworks:** React 19.3, React Router 8.4 and Bootstrap 5.3 replace React 17, React Router 5
   and Bootstrap 4, and `src/index.jsx` mounts the app with `createRoot`.
-- **Routing:** `react-router-dom` is gone; the app imports from `react-router`. React Router 8 no
-  longer passes `match` and `history` to page components, and class components cannot call its
-  hooks, so `src/router.jsx` hands each page the current `location` and a `navigate` function. The
-  results page returns to the home page through `Navigate`.
+- **Routing:** `react-router-dom` is gone; the app imports from `react-router`.
+  - React Router 8 no longer passes `match` and `history` to page components, and class components
+    cannot call its hooks, so `src/router.jsx` hands each page the current `location` and a
+    `navigate` function.
+  - The results page returns to the home page through `Navigate`.
 - **Styling:**
   - Bootstrap 5 dropped the `close` and `card-columns` styles, pads cards and list items only inside
     `.card` and `.list-group`, underlines links, and resets card heights.
@@ -435,20 +439,20 @@ Every change to Meta Search Engine, newest first, in one shape: the summary from
 
 ### Changed
 
-- **Results page:** saved results are listed above the others, each group in its original order,
-  on a pale yellow background with rounded corners. The 2021 feature list had this as not yet
-  implemented.
-- **When it changes:** choosing Favourite colours the result at once, and Remove clears it. The
-  result moves only when the list is next drawn, after a filter change, a new search, a return from
-  My Pages or a reload, so the list never jumps under the pointer.
+- **Results page:** saved results are listed above the others, each group in its original order, on
+  a pale yellow background with rounded corners.
+  - The 2021 feature list had this as not yet implemented.
+- **When it changes:** choosing Favourite colours the result at once, and Remove clears it.
+  - The result moves only when the list is next drawn, after a filter change, a new search, a return
+    from My Pages or a reload, so the list never jumps under the pointer.
 - **Code:** a `SearchResult` component in `src/searchResults.jsx` draws each result with its
   button, replacing the button-only `FavouriteButton`.
 
 ### Checked
 
-- **Checks:** two new tests cover the colour and the order, and all 14 pass. Headless Chromium
-  screenshots showed two newly saved results coloured in place and listed first after a return
-  from My Pages, without page errors.
+- **Checks:** two new tests cover the colour and the order, and all 14 pass.
+  - Headless Chromium screenshots showed two newly saved results coloured in place and listed first
+    after a return from My Pages, without page errors.
 
 <a id="automated-tests"></a>
 
@@ -490,8 +494,9 @@ Every change to Meta Search Engine, newest first, in one shape: the summary from
   filter column and land on top of the site's name.
 - **Dependencies:** `bootstrap-icons`, `web-vitals` and the three testing libraries left
   `package.json`, as did `jquery` and `popper.js`, which npm still installs because Bootstrap 4
-  needs them. The app now needs React, React DOM, React Router, React Router DOM, Bootstrap and
-  `local-storage`.
+  needs them.
+  - The app now needs React, React DOM, React Router, React Router DOM, Bootstrap and
+    `local-storage`.
 
 ### Checked
 
@@ -533,9 +538,9 @@ Every change to Meta Search Engine, newest first, in one shape: the summary from
     were all in removed packages.
   - The app's own packages are unchanged; nothing imports `jquery`, `popper.js`, `bootstrap-icons`,
     `web-vitals` or the testing libraries, which stay listed.
-- **Search:** the development line that set the previous query to `123` is gone. A new query loads
-  the six bundled sample results, so every query shows them, including a new search from the
-  results page.
+- **Search:** the development line that set the previous query to `123` is gone.
+  - A new query loads the six bundled sample results, so every query shows them, including a new
+    search from the results page.
 - **Clear button:** it empties the search box. It used to reset the form, which put the previous
   query back.
 - **Favourite buttons:**
@@ -571,8 +576,8 @@ Every change to Meta Search Engine, newest first, in one shape: the summary from
     background.
   - It sits outside `html/`, so the build does not serve it.
 - **Favicon:** `html/favicon.ico`, which `index.html` already loads, was React's default logo from
-  the Create React App template. It is now an icon file holding the same artwork at 16, 32, 48, 64,
-  128 and 256 pixels.
+  the Create React App template.
+  - It is now an icon file holding the same artwork at 16, 32, 48, 64, 128 and 256 pixels.
 - **Finder:** the project folder's icon was set from the same master.
 
 ### Checked
@@ -594,22 +599,23 @@ Every change to Meta Search Engine, newest first, in one shape: the summary from
 
 ### Changed
 
-- **Dependencies:** the committed `node_modules` folder is gone from every commit, and
-  `.gitignore` now ignores the whole folder instead of its cache alone, so dependencies come from
-  `npm install` rather than the repository. The project's history packs to 1.4 MiB instead of
-  88.7 MiB.
-- **Commits:** the four commits that changed nothing but `node_modules` — Version 3.4 and
-  Versions 3.12 to 3.14 — were left out. The remaining commits keep their authors and dates, and
-  their messages apart from the commit id that the revert of Version 3.23 cites; every commit id
-  changed.
+- **Dependencies:** the committed `node_modules` folder is gone from every commit, and `.gitignore`
+  now ignores the whole folder instead of its cache alone, so dependencies come from `npm install`
+  rather than the repository.
+  - The project's history packs to 1.4 MiB instead of 88.7 MiB.
+- **Commits:** the four commits that changed nothing but `node_modules` — Version 3.4 and Versions
+  3.12 to 3.14 — were left out.
+  - The remaining commits keep their authors and dates, and their messages apart from the commit id
+    that the revert of Version 3.23 cites; every commit id changed.
 - **Credentials:** the ValueSERP API key in `src/searchBar.jsx`, later `src/searchResults.jsx`, and
   the two Google API keys in the February 2021 `server.js` and `main/main.html` read `REDACTED` in
-  every commit. No other key-shaped value remains in the history.
+  every commit.
+  - No other key-shaped value remains in the history.
 - **Authorship:** the 26 commits that named a personal email address now name the author's GitHub
   noreply address.
 - **Documentation:** this README keeps the 2021 feature list and patch notes and adds the current
   state, setup, workflow, architecture, project map and this change history.
-  [CONTRIBUTING.md](CONTRIBUTING.md) states how changes are made and checked.
+  - [CONTRIBUTING.md](CONTRIBUTING.md) states how changes are made and checked.
 - **Unchanged:** the application source and its dependencies, so the build failure that the
   [webpack 5 upgrade record](#webpack-5-upgrade) describes remained.
 
@@ -640,7 +646,8 @@ Every change to Meta Search Engine, newest first, in one shape: the summary from
 
 - **Merged:** url-parse 1.5.10 (pull request #1, 2022-02-28) and async 2.6.4 (#4, 2022-05-19);
   node-forge 1.3.0, minimist 1.2.6, eventsource 1.1.1 and terser 4.8.1 (#2, #3, #5 and #6, all on
-  2022-09-11). Only node-forge changed `package.json`; the others changed the lock file.
+  2022-09-11).
+  - Only node-forge changed `package.json`; the others changed the lock file.
 - **Closed:** pull request #7, which updated ejs and workbox-webpack-plugin, was closed without
   merging.
 - **Lock file:** `package-lock.json` was deleted on 2022-09-11, so installs resolve the version
@@ -660,8 +667,8 @@ Every change to Meta Search Engine, newest first, in one shape: the summary from
   postcss-loader 6, postcss-preset-env 7 and `@svgr/webpack` 6, added node-forge, and refreshed the
   committed `node_modules`.
 - **Effect:** the webpack configuration in `config/` still came from Create React App 4 and requires
-  `react-dev-utils/WatchMissingNodeModulesPlugin`, which `react-dev-utils` 12 does not include. Since
-  this change, `npm start` and `npm run build` stop at that missing module.
+  `react-dev-utils/WatchMissingNodeModulesPlugin`, which `react-dev-utils` 12 does not include.
+  - Since this change, `npm start` and `npm run build` stop at that missing module.
 
 <a id="favourite-pages"></a>
 
