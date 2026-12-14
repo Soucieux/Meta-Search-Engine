@@ -1,27 +1,13 @@
-# Meta Search Engine
+# 🔎 Meta Search Engine
+
+> Meta Search Engine is a single-page search front end, created with React in winter term 2021.
 
 ![Platform](https://img.shields.io/badge/Platform-Browser-blue) ![React](https://img.shields.io/badge/React-19-orange) ![History](https://img.shields.io/badge/History-dated-9f9f9f) ![Routing](https://img.shields.io/badge/Routing-React%20Router%208-ca4245) ![Styling](https://img.shields.io/badge/Styling-Bootstrap%205-7952b3) ![Status](https://img.shields.io/badge/Status-2021%20prototype-9f9f9f)
 
-[Quick start](#quick-start) · [Architecture](#architecture) · [Change history](#change-history)
+[Quick start](#-quick-start) · [Architecture](#-architecture) · [Change history](#-change-history)
 
 <!-- project-control:section=overview -->
-## Overview
-
-Meta Search Engine is a single-page search front end, created with React in winter term 2021.
-
-- It was built to gather results from several search engines into one list: a home page with a
-  search box, a results page with a websites filter and a search-engine filter, and **My Pages**, a
-  collection of saved results.
-- Everything it keeps stays in the browser.
-
-It searches the **live web** through Tavily, a web search service with a free monthly allowance.
-
-- The Tavily key stays with the local development server, which passes each query on.
-- Google and Bing are shown but unavailable: only Google was ever connected, through the ValueSERP
-  search API; that request was commented out in March 2021 and removed on 2026-10-02.
-
-<!-- project-control:section=overview -->
-## Capabilities
+## ✨ Capabilities
 
 - **Search:** Type a query on the home page and read the ten live results Tavily returns, in its order, with the search words in bold.
 - **Filters:** Hide a website's results by unticking it, and switch the web results on and off.
@@ -31,6 +17,8 @@ It searches the **live web** through Tavily, a web search service with a free mo
 <!-- project-control:section=ignore -->
 ### In detail
 
+Meta Search Engine was built to gather results from several search engines into one list: a home page with a search box, a results page with a websites filter and a search-engine filter, and **My Pages**, a collection of saved results.
+
 The feature list as the project recorded it at Version 3.31 in April 2021, by what each part covers today, and the state checked on 2026-10-02 with Node.js 22.
 
 #### Search
@@ -38,7 +26,7 @@ The feature list as the project recorded it at Version 3.31 in April 2021, by wh
 - **Completed in 2021:** Search bar; Search results; Search engine filter (Google).
 - **Search:** every query asks Tavily for 10 live results through the development server and lists them in Tavily's order.
   - Without a Tavily key, or once the month's free searches are used up, the results page says why.
-  - Google and Bing are unavailable.
+  - Google and Bing are shown but unavailable: only Google was ever connected, through the ValueSERP search API; that request was commented out in March 2021 and removed on 2026-10-02.
 - **Build:** Vite serves the app with `npm start` and builds it with `npm run build`.
 
 #### Filters
@@ -58,7 +46,7 @@ The feature list as the project recorded it at Version 3.31 in April 2021, by wh
 - **Not yet implemented:** Customized searching on google domain,location,gl,hl.
 - **Tests:** `npm test` runs 53 tests: the app's pages, filters, favourites and saved state against a stand-in for Tavily, the live search's answers and refusals, and the snippets with their bold search words.
 
-## Quick start
+## 🚀 Quick start
 
 Requires Node.js 22.22 or newer, and npm. Live search needs a free API key from
 [Tavily](https://tavily.com). Run every command from this folder.
@@ -83,7 +71,7 @@ Without a key, the results page says how to add one.
 - `npm test` runs the tests once.
 
 <!-- project-control:section=workflows -->
-## Workflow
+## 🔄 Workflow
 
 ```text
 Search and filter
@@ -108,7 +96,7 @@ Open a saved page, remove it, or go back to the results
 ```
 
 <!-- project-control:section=architecture -->
-## Architecture
+## 🧱 Architecture
 
 The app runs in the browser. `src/index.jsx` mounts the router, class components draw the three
 pages, and every piece of state lives in the browser's local storage.
@@ -150,7 +138,7 @@ pages, and every piece of state lives in the browser's local storage.
 | Vitest | Runs the tests in `src/` and `scripts/` for `npm test`; in a simulated browser page from jsdom, React Testing Library drives the app through its router against a stand-in for Tavily. |
 | Scripts | `scripts/liveSearch.js` is the servers' live search, which asks Tavily. |
 
-## Project structure
+## 📁 Project structure
 
 | Path | Contents |
 |---|---|
@@ -166,12 +154,12 @@ pages, and every piece of state lives in the browser's local storage.
 | `CHANGELOG.svg` | The history strip drawn from the changelog. |
 
 <!-- project-control:section=ignore -->
-## Contributing
+## 🤝 Contributing
 
 For source changes, follow the [Meta Search Engine contribution guide](CONTRIBUTING.md).
 
 <!-- project-control:section=history -->
-## Change history
+## ⏳ Change history
 
 ![Changelog history, 2020 – 2026: 29 entries; busiest October 2026 (23); quiet Nov 2025 – Sep 2026; no releases yet.](CHANGELOG.svg)
 
