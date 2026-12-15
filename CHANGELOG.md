@@ -2,6 +2,42 @@
 
 Every change to Meta Search Engine, newest first, in one shape: the summary from the history table, then what changed, what was checked and how it was delivered. The README's Change history table lists the newest 10 and links here.
 
+<a id="react-router-8-5-advisories-cleared"></a>
+
+## React Router advisories cleared — 2026-12-15
+
+- **Security:** Cleared the two high React Router advisories GitHub reported.
+- **Versions:** React Router 8.5.4; nothing is added.
+- **Exposure:** Both concern server rendering and data loading, which the app does not use; it routes in the browser only.
+- **Tests:** The 53 tests, the production build and a browser run through the three pages pass.
+
+### Changed
+
+- **What was reported:**
+  - React Router 8.4.0 carried two high advisories on 2026-12-15: unbounded route expansion while
+    rendering a document on the server (GHSA-2rq8-3rm6-2w8f), and prototype pollution in its bundled
+    turbo-stream decoder (GHSA-qhgm-jj2j-75wj).
+- **Exposure:**
+  - The app uses `BrowserRouter` with `Routes`, `Route` and `Link`; it renders nothing on a server
+    and loads no route data, so neither path runs in it.
+- **Fix:**
+  - `package.json` asks for `react-router` ^8.5.4, the newest 8.5 patch; the advisories are fixed
+    from 8.5.1.
+  - The lockfile pins 8.5.4, and npm drops the entries of two optional type packages, `@types/node`
+    and `undici-types`, which were never installed.
+- **Unchanged:** the three pages, the live search, the key's place in `.env.local`, and the stored
+  data.
+
+### Checked
+
+- **Evidence:**
+  - `npm audit` reports no vulnerabilities, down from one high finding.
+  - `npm test` passes all 53 tests before and after, and `npm run build` builds 112 modules, up
+    from 110, on React Router 8.5.4.
+  - A build given a made-up `TAVILY_API_KEY` contains no trace of it.
+  - In headless Chromium against the built app, a search opens the results page, My Pages opens
+    from its link and directly, Back and the home link return, and there are no page errors.
+
 <a id="vite-8-3-advisories-cleared"></a>
 
 ## Vite and undici advisories cleared — 2026-10-25
