@@ -161,7 +161,7 @@ For source changes, follow the [Meta Search Engine contribution guide](CONTRIBUT
 <!-- project-control:section=history -->
 ## ⏳ Change history
 
-![Changelog history, 2020 – 2026: 30 entries; busiest October 2026 (23); quiet Jan 2026 – Sep 2026; no releases yet.](CHANGELOG.svg)
+![Changelog history, 2020 – 2026: 31 entries; busiest October 2026 (23); quiet Jan 2026 – Sep 2026; no releases yet.](CHANGELOG.svg)
 
 **Change-history numbering:** This project uses dated history and does not assign project-level
 version or build numbers. Follow the [version and build policy](CONTRIBUTING.md#version-and-build-policy).
@@ -176,6 +176,7 @@ One record per change; complete details and evidence are in [CHANGELOG.md](CHANG
 
 | Record | Date | Highlights | Details |
 |---|---|---|---|
+| Maintenance | 2026-12-18 | <ul><li><strong>Build tooling</strong> Vite resolves to 8.3.7 with updated Rolldown and PostCSS dependencies.</li></ul> | [Full record](CHANGELOG.md#vite-build-tool-update) |
 | Maintenance | 2026-12-15 | <ul><li><strong>Security:</strong> Cleared the two high React Router advisories GitHub reported.</li><li><strong>Versions:</strong> React Router 8.5.4; nothing is added.</li><li><strong>Exposure:</strong> Both concern server rendering and data loading, which the app does not use; it routes in the browser only.</li><li><strong>Tests:</strong> The 53 tests, the production build and a browser run through the three pages pass.</li></ul> | [Full record](CHANGELOG.md#react-router-8-5-advisories-cleared) |
 | Maintenance | 2026-10-25 | <ul><li><strong>Security:</strong> Cleared the six Vite advisories GitHub reported, one high, and the three high undici advisories <code>npm audit</code> added.</li><li><strong>Versions:</strong> Vite 8.3.5 and undici 8.12.3; nothing is added or removed.</li><li><strong>Exposure:</strong> Vite's development and preview servers are how the app runs, so its advisories applied to the running app; undici serves only the tests' simulated page.</li><li><strong>Tests:</strong> The 53 tests and the production build pass.</li></ul> | [Full record](CHANGELOG.md#vite-8-3-advisories-cleared) |
 | Documentation | 2026-10-07 | <ul><li><strong>Documentation:</strong> Every In detail heading names a map item: the 2021 feature list and the current state regrouped under Search, Filters, Saved websites and Where it stands, every item kept.</li></ul> | [Full record](CHANGELOG.md#in-detail-named-as-the-map) |
@@ -185,7 +186,6 @@ One record per change; complete details and evidence are in [CHANGELOG.md](CHANG
 | Documentation | 2026-10-06 | <ul><li><strong>Layout:</strong> The line of section links under the title now holds three quick links, Quick start, Architecture and Change history, in place of one for every section; the outline of the whole README is the one GitHub, Obsidian and Project Control provide.</li></ul> | [Full record](CHANGELOG.md#three-quick-links) |
 | Documentation | 2026-10-06 | <ul><li><strong>Audit:</strong> The structure table lists the contributor guide and the changelog, the two root documents it lacked.</li></ul> | [Full record](CHANGELOG.md#readme-source-audit) |
 | Documentation | 2026-10-06 | <ul><li><strong>History:</strong> The complete change history now lives in <code>CHANGELOG.md</code>, one entry per change with its summary, what changed, what was checked and how it was delivered; the README table keeps the newest ten rows and opens each entry from its Details cell.</li></ul> | [Full record](CHANGELOG.md#changelog) |
-| Documentation | 2026-10-05 | <ul><li><strong>Alignment:</strong> The badge row now opens with the platform and names the history mode; the JavaScript badge went, as the Architecture table names the language.</li></ul> | [Full record](CHANGELOG.md#readme-alignment) |
 ---
 
 <!-- project-control:section=ignore -->

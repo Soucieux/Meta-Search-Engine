@@ -2,6 +2,21 @@
 
 Every change to Meta Search Engine, newest first, in one shape: the summary from the history table, then what changed, what was checked and how it was delivered. The README's Change history table lists the newest 10 and links here.
 
+<a id="vite-build-tool-update"></a>
+
+## Vite build tool update — 2026-12-18
+
+- **Build tooling** Vite resolves to 8.3.7 with updated Rolldown and PostCSS dependencies.
+
+### Changed
+
+- **Tooling.** The build uses Vite 8.3.7. Its lockfile resolves Rolldown 1.2.19 and PostCSS 8.5.35.
+
+### Checked
+
+- **Dependencies.** The isolated npm install, dependency-tree check and Vite configuration load passed. The updated lock returned no OSV matches.
+- **Build and tests.** The production build passed and contained zero copies of the disposable test marker. All 13 web search model tests passed.
+
 <a id="react-router-8-5-advisories-cleared"></a>
 
 ## React Router advisories cleared — 2026-12-15
